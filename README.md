@@ -82,7 +82,7 @@ LunaSync follows the **MVVM (Model–View–ViewModel)** architecture pattern to
 The application is distributed via APK.
 
 👉 Download the latest version from the **Releases** section:
-`(Add your GitHub Release link here)`
+[LunaSync v1.0 APK](https://github.com/DharzShiro/LunaSync/releases/download/v1.0/LunaSync.apk)
 
 ---
 
